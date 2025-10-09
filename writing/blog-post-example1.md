@@ -7,11 +7,17 @@ notes: |
 
 # Seed & discussion
 
-I would like to write a blog post style article on how the housing problem in Australia is crowding out future spending. People buying houses today will have reduced lifetime spending which will reduce social engagement and other opportunities.  It would be good to do some analysis to show that current house prices will cause future crowding out of spending.
+1. I would like to write a blog post style article on how the housing problem in Australia is crowding out future spending. People buying houses today will have reduced lifetime spending which will reduce social engagement and other opportunities.  It would be good to do some analysis to show that current house prices will cause future crowding out of spending.
 
-Are housing purchases including in GDP?
+{{ initial article written }}
+
+2. Are housing purchases including in GDP?
+
+{{ output asking if I want to implement updates based on the findings }}
 
 Yes please.
+
+{{ section on GDP added }}
 
 # Results
 
